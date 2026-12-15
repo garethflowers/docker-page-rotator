@@ -1,4 +1,4 @@
-FROM php:8.5.12-alpine
+FROM php:8.5.13-alpine
 
 ARG BUILD_DATE
 ARG VCS_REF
